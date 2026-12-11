@@ -1,0 +1,11 @@
+name: znl
+channels:
+  - conda-forge
+dependencies:
+  - python>=3.11
+  - pytango>=10
+  - numpy
+  - pyvisa
+  - pyvisa-py
+  - pytest
+  - pip

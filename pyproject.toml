@@ -1,0 +1,32 @@
+[build-system]
+requires = ["setuptools>=69"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "tango-rohdeschwarz-vna"
+version = "0.1.0"
+description = "Tango device server for the Rohde & Schwarz ZNL20 vector network analyzer"
+readme = "README.md"
+license = "MIT"
+license-files = ["LICENSE"]
+authors = [{ name = "Michael Schneider" }]
+requires-python = ">=3.11"
+dependencies = [
+    "pytango>=10",
+    "numpy",
+    "pyvisa",
+    "pyvisa-py",
+]
+
+[project.optional-dependencies]
+test = ["pytest"]
+
+[project.scripts]
+RohdeSchwarzVNA = "tango_rohdeschwarz_vna.device:main"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src", "tests"]
+markers = [
+    "znl: needs a real ZNL20, reachable through the VISA resource in ZNL_RESOURCE",
+]
