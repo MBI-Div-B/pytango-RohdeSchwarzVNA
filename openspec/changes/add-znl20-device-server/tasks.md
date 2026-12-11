@@ -50,5 +50,5 @@
 
 ## Workflow follow-up
 
-- Update the wiki page `projects/pytango-RS-ZNL20/pytango-RS-ZNL20.md` with the bench results and any design changes.
+- Update the wiki page `projects/pytango-RohdeSchwarzVNA/pytango-RohdeSchwarzVNA.md` with the bench results and any design changes.
 - Archive the change with `/opsx:archive` once all tasks are done.

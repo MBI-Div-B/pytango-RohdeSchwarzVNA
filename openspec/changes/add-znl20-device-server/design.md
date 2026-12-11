@@ -4,7 +4,7 @@
 
 The repository is empty: this change creates the whole device server. See proposal.md for motivation and the specs for the required behavior.
 
-Instrument facts that shape the design (ZNL/ZNLE user manual v23, FW 1.80; copy in the personal wiki, `projects/pytango-RS-ZNL20/assets/`):
+Instrument facts that shape the design (ZNL/ZNLE user manual v23, FW 1.80; copy in the personal wiki, `projects/pytango-RohdeSchwarzVNA/assets/`):
 
 - Settings: `SENS1:FREQ:CENT|SPAN|STAR|STOP`, `SENS1:SWE:POIN` (1 to 100001), `SENS1:BAND` (1 Hz to 500 kHz, rounded to 1-1.5-2-3-5-7 steps), `SOUR1:POW`, `OUTP`, `SENS1:AVER[:STAT]`, `SENS1:AVER:COUN` (1 to 1000), `SENS1:AVER:MODE RED`, `SENS1:AVER:CLE`, `SENS1:SWE:TIME?`, `SENS1:CORR?`.
 - **No remote signal marks the end of a sweep in continuous mode.** The OPERation status register is unused, and there is no ABORt in the VNA command set. In single-sweep mode, `INIT1; *OPC` sets ESR bit 0 at the end of the group, and `CALC1:DATA:NSW:COUN?` counts the finished sweeps of a group with `SWE:COUN > 1`.

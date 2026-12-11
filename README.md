@@ -1,4 +1,4 @@
-# pytango-RS-ZNL20
+# pytango-RohdeSchwarzVNA
 
 Tango device server for the Rohde & Schwarz ZNL20 vector network analyzer
 (VNA mode). It sets up the frequency sweep of channel 1, runs S21/S11
